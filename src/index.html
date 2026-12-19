@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141d2d">
+  <meta name="description" content="Review synthetic invoices against purchase orders and goods receipts.">
+  <title>Invoice Reviewer</title>
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="sidebar">
+    <a href="/" class="brand"><span class="brand-icon" data-icon="receipt"></span><span>Invoice Reviewer</span></a>
+    <nav aria-label="Workspace">
+      <button class="side-link active" data-action="home"><span data-icon="layout"></span>Review workspace</button>
+      <button class="side-link" data-action="samples"><span data-icon="folder"></span>Sample files</button>
+      <button class="side-link" data-action="help"><span data-icon="help"></span>How it works</button>
+      <a class="side-link" href="https://github.com/msaimanish/invoice-reviewer-template" target="_blank" rel="noopener noreferrer"><span data-icon="code"></span>Make your own</a>
+    </nav>
+    <div class="side-bottom"><span class="side-shield" data-icon="shield"></span><div><strong>Synthetic data only</strong><p>Don't upload real invoices.</p></div></div>
+  </aside>
+  <div class="shell">
+    <header class="topbar">
+      <div class="breadcrumbs"><span data-icon="layout"></span><span>Workspace</span><span class="bread-angle" data-icon="chevron"></span><strong>Invoice review</strong></div>
+      <button class="button primary top-new" data-action="new"><span data-icon="plus"></span>New review</button>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="page-intro" aria-labelledby="heading">
+        <div><h1 id="heading">Invoice review</h1><p>Compare what was billed, ordered, and received.</p></div>
+        <button type="button" class="button outline" data-action="samples"><span data-icon="folder"></span>Sample files</button>
+      </section>
+      <div id="workspace"></div>
+    </main>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 960 >>
+stream
+0.10 0.14 0.22 rg
+BT /F2 22 Tf 45 740 Td (Meridian Works) Tj ET
+BT /F2 17 Tf 45 695 Td (INVOICE) Tj ET
+BT /F2 13 Tf 45 665 Td (EVAL-A) Tj ET
+BT /F1 12 Tf 45 644 Td (Synthetic sample document) Tj ET
+BT /F1 12 Tf 45 625 Td (Currency: INR) Tj ET
+0.77 0.82 0.88 RG 0.8 w 45 597 m 565 597 l S
+BT /F2 11 Tf 45 575 Td (Qty) Tj ET
+BT /F2 11 Tf 105 575 Td (Unit) Tj ET
+BT /F2 11 Tf 155 575 Td (Description) Tj ET
+BT /F2 11 Tf 420 575 Td (Unit price) Tj ET
+BT /F2 11 Tf 500 575 Td (Amount) Tj ET
+BT /F1 12 Tf 45 545 Td (50) Tj ET
+BT /F1 12 Tf 105 545 Td (ea) Tj ET
+BT /F1 12 Tf 155 545 Td (SS Flange) Tj ET
+BT /F1 12 Tf 420 545 Td (120) Tj ET
+BT /F1 12 Tf 500 545 Td (6000.00) Tj ET
+BT /F1 12 Tf 45 516 Td (200) Tj ET
+BT /F1 12 Tf 105 516 Td (ea) Tj ET
+BT /F1 12 Tf 155 516 Td (Nitrile gloves) Tj ET
+BT /F1 12 Tf 420 516 Td (12) Tj ET
+BT /F1 12 Tf 500 516 Td (2400.00) Tj ET
+0.77 0.82 0.88 RG 0.8 w 45 495 m 565 495 l S
+BT /F1 12 Tf 45 432 Td (For evaluation only) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1407
+%%EOF

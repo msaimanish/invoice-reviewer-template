@@ -1,0 +1,69 @@
+[
+  {
+    "id": "held-out-a",
+    "lines": [
+      {
+        "description": "SS Flange",
+        "quantity": "50",
+        "unitPrice": "120",
+        "unit": "ea",
+        "currency": "INR",
+        "page": 1,
+        "expectedId": "PO-001",
+        "flags": [
+          "price",
+          "quantity"
+        ]
+      },
+      {
+        "description": "Nitrile gloves",
+        "quantity": "200",
+        "unitPrice": "12",
+        "unit": "ea",
+        "currency": "INR",
+        "page": 1,
+        "expectedId": "PO-002",
+        "flags": []
+      }
+    ]
+  },
+  {
+    "id": "held-out-b",
+    "lines": [
+      {
+        "description": "Nitrile gloves",
+        "quantity": "200",
+        "unitPrice": "13",
+        "unit": "ea",
+        "currency": "INR",
+        "page": 1,
+        "expectedId": "PO-002",
+        "flags": [
+          "price"
+        ]
+      },
+      {
+        "description": "SS washer M10",
+        "quantity": "100",
+        "unitPrice": "8",
+        "unit": "ea",
+        "currency": "INR",
+        "page": 1,
+        "expectedId": "PO-003",
+        "flags": []
+      },
+      {
+        "description": "CLR packing tape",
+        "quantity": "26",
+        "unitPrice": "75",
+        "unit": "ea",
+        "currency": "INR",
+        "page": 1,
+        "expectedId": "PO-004",
+        "flags": [
+          "quantity"
+        ]
+      }
+    ]
+  }
+]

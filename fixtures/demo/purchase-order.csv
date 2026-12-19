@@ -1,0 +1,6 @@
+line_id,sku,description,ordered_qty,unit_price,unit,currency
+PO-001,,Stainless steel flange,50,100,ea,INR
+PO-002,,Nitrile gloves,200,12,ea,INR
+PO-003,,Stainless steel washer M10,100,8,ea,INR
+PO-004,,Clear packing tape,24,75,ea,INR
+PO-005,,Galvanized steel washer M10,100,7,ea,INR

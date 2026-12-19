@@ -1,0 +1,21 @@
+{
+  "name": "invoice-discrepancy-reviewer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && node --env-file-if-exists=.env.local scripts/serve.mjs",
+    "test": "node --test",
+    "fixtures": "node scripts/fixtures.mjs",
+    "evaluate": "node --env-file-if-exists=.env.local scripts/evaluate.mjs"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "4.0.146",
+    "ai": "7.1.15",
+    "pdfjs-dist": "6.5.438"
+  }
+}

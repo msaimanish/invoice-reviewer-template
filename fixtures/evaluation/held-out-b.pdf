@@ -1,0 +1,60 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1009 >>
+stream
+0.10 0.14 0.22 rg
+BT /F2 22 Tf 45 740 Td (Pine Industrial Trading) Tj ET
+BT /F2 17 Tf 425 740 Td (INVOICE) Tj ET
+BT /F2 13 Tf 45 665 Td (EVAL-B) Tj ET
+BT /F1 12 Tf 45 644 Td (Synthetic sample document) Tj ET
+BT /F1 12 Tf 425 625 Td (Amounts in INR) Tj ET
+0.77 0.82 0.88 RG 0.8 w 45 597 m 565 597 l S
+BT /F2 11 Tf 90 575 Td (Description) Tj ET
+BT /F2 11 Tf 340 575 Td (Qty) Tj ET
+BT /F2 11 Tf 405 575 Td (Unit) Tj ET
+BT /F2 11 Tf 478 575 Td (Unit price) Tj ET
+BT /F1 12 Tf 90 545 Td (Nitrile gloves) Tj ET
+BT /F1 12 Tf 340 545 Td (200) Tj ET
+BT /F1 12 Tf 405 545 Td (ea) Tj ET
+BT /F1 12 Tf 478 545 Td (13) Tj ET
+BT /F1 12 Tf 90 509 Td (SS washer M10) Tj ET
+BT /F1 12 Tf 340 509 Td (100) Tj ET
+BT /F1 12 Tf 405 509 Td (ea) Tj ET
+BT /F1 12 Tf 478 509 Td (8) Tj ET
+BT /F1 12 Tf 90 473 Td (CLR packing tape) Tj ET
+BT /F1 12 Tf 340 473 Td (26) Tj ET
+BT /F1 12 Tf 405 473 Td (ea) Tj ET
+BT /F1 12 Tf 478 473 Td (75) Tj ET
+0.77 0.82 0.88 RG 0.8 w 45 445 m 565 445 l S
+BT /F1 12 Tf 45 403 Td (For evaluation only) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1457
+%%EOF
