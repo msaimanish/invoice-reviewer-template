@@ -214,6 +214,12 @@ dialog::backdrop { background: #101b30a6; }
   .upload-grid { grid-template-columns: 1fr; gap: 8px; }
   .upload-tile { min-height: 88px; }
 }
+@media (max-width: 380px) {
+  .sidebar { padding-inline: 10px; }
+  .sidebar nav { gap: 3px; }
+  .brand { padding-inline: 0; }
+  .side-link { width: 32px; }
+}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
